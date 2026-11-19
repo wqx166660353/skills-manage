@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41784141-33bf-486b-b50e-93d678e35dc6",
+  "path": "weekly-digests",
+  "path_key": "weekly-digests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/weekly-digests",
+    "branch": null
+  }
+}

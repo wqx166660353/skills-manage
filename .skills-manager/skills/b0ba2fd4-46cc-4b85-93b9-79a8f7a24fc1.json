@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0ba2fd4-46cc-4b85-93b9-79a8f7a24fc1",
+  "path": "correct-from-memory",
+  "path_key": "correct-from-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

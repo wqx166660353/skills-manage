@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67413245-75a8-4d5a-82cd-cd8e0bdd3ef4",
+  "path": "smart-explore",
+  "path_key": "smart-explore",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/smart-explore",
+    "branch": null
+  }
+}

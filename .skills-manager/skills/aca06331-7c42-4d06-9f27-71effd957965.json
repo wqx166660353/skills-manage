@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aca06331-7c42-4d06-9f27-71effd957965",
+  "path": "mode-creator",
+  "path_key": "mode-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/mode-creator",
+    "branch": null
+  }
+}

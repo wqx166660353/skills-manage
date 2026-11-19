@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c23489f8-990b-4b1a-ab99-bd9dbcf91e9c",
+  "path": "oh-my-issues",
+  "path_key": "oh-my-issues",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/oh-my-issues",
+    "branch": null
+  }
+}

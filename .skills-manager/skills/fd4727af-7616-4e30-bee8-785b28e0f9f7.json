@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd4727af-7616-4e30-bee8-785b28e0f9f7",
+  "path": "what-the",
+  "path_key": "what-the",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/what-the",
+    "branch": null
+  }
+}

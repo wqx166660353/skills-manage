@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b85fc73-ed82-4fa1-a34e-0216ac999f42",
+  "path": "wowerpoint",
+  "path_key": "wowerpoint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/wowerpoint",
+    "branch": null
+  }
+}

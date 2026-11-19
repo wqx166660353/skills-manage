@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82a28e0e-87c1-4596-b234-52e47bcc8fe5",
+  "path": "knowledge-agent",
+  "path_key": "knowledge-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/knowledge-agent",
+    "branch": null
+  }
+}

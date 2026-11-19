@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76322de3-b618-40cb-84de-609e2ce92e58",
+  "path": "timeline-report",
+  "path_key": "timeline-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/timeline-report",
+    "branch": null
+  }
+}

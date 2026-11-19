@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db2c5d16-ffac-45cc-a362-0289f16a059c",
+  "path": "childhood",
+  "path_key": "childhood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/childhood",
+    "branch": null
+  }
+}

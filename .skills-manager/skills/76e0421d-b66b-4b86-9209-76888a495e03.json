@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76e0421d-b66b-4b86-9209-76888a495e03",
+  "path": "do",
+  "path_key": "do",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/do",
+    "branch": null
+  }
+}

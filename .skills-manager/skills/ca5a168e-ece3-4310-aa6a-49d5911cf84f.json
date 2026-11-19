@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca5a168e-ece3-4310-aa6a-49d5911cf84f",
+  "path": "build-and-release",
+  "path_key": "build-and-release",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/build-and-release",
+    "branch": null
+  }
+}

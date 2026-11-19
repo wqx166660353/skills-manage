@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7209cc02-804a-412c-88f0-47f58c1dd800",
+  "path": "mem-search",
+  "path_key": "mem-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/mem-search",
+    "branch": null
+  }
+}

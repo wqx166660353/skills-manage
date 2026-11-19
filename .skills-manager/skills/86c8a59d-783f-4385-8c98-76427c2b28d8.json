@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86c8a59d-783f-4385-8c98-76427c2b28d8",
+  "path": "correct",
+  "path_key": "correct",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/paipaipai666/dsh-pstack.git",
+    "subpath": "pstack/pstack/skills/correct",
+    "branch": "main"
+  }
+}

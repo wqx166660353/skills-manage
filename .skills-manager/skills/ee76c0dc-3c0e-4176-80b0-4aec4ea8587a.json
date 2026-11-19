@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee76c0dc-3c0e-4176-80b0-4aec4ea8587a",
+  "path": "pathfinder",
+  "path_key": "pathfinder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/pathfinder",
+    "branch": null
+  }
+}

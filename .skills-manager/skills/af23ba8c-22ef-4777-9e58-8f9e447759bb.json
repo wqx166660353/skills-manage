@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af23ba8c-22ef-4777-9e58-8f9e447759bb",
+  "path": "standup",
+  "path_key": "standup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/standup",
+    "branch": null
+  }
+}

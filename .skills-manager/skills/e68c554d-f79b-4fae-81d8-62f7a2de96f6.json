@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e68c554d-f79b-4fae-81d8-62f7a2de96f6",
+  "path": "backup-setup",
+  "path_key": "backup-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/backup-setup",
+    "branch": null
+  }
+}

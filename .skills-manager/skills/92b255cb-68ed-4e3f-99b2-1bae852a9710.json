@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92b255cb-68ed-4e3f-99b2-1bae852a9710",
+  "path": "how-it-works",
+  "path_key": "how-it-works",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/how-it-works",
+    "branch": null
+  }
+}

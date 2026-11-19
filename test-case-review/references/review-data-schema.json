@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Test case review data",
+  "type": "object",
+  "required": ["meta", "cases"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["project", "code_baseline", "review_date"],
+      "properties": {
+        "project": {"type": "string", "description": "项目/版本名称"},
+        "code_baseline": {"type": "string", "description": "代码基线，例如 cddcp-org-service / cddcp-center-service"},
+        "review_date": {"type": "string", "description": "yyyy-MM-dd"},
+        "method": {"type": "string", "description": "评审方法，默认：静态代码走查 + 文档对照"},
+        "scope": {"type": "string", "description": "代码/文档范围说明"},
+        "limitations": {"type": "string", "description": "评审限制，例如未部署/未执行前端"},
+        "title": {"type": "string", "description": "报告标题，默认 <project>测试用例评审报告"},
+        "quality_notes": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "质量评估补充段落"
+        }
+      }
+    },
+    "module_notes": {
+      "type": "object",
+      "additionalProperties": {"type": "string"},
+      "description": "模块名 -> 模块评审结论短段落"
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "severity", "type", "cases", "description"],
+        "properties": {
+          "id": {"type": "string"},
+          "severity": {"enum": ["P0", "P1", "P2"]},
+          "type": {"type": "string", "description": "用例错误 / 代码实现 / 测试数据 / 需求冲突 / 前端不可验证 / 环境依赖 / 设计缺陷"},
+          "cases": {"type": "string", "description": "关联用例，可写 KHJ-434/474 或逗号分隔"},
+          "description": {"type": "string"},
+          "evidence": {"type": "string"},
+          "recommendation": {"type": "string"}
+        }
+      }
+    },
+    "cases": {
+      "oneOf": [
+        {
+          "type": "array",
+          "items": {"$ref": "#/definitions/case"}
+        },
+        {
+          "type": "object",
+          "additionalProperties": {"$ref": "#/definitions/case"},
+          "description": "case ID -> case object"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "case": {
+      "type": "object",
+      "required": ["id", "verdict", "issue", "severity"],
+      "properties": {
+        "id": {"type": "string"},
+        "title": {"type": "string"},
+        "priority": {"type": "string"},
+        "type": {"type": "string"},
+        "module": {"type": "string"},
+        "original_status": {"type": "string"},
+        "verdict": {
+          "enum": ["一致", "部分一致", "不一致-用例问题", "不一致-代码问题", "无法判定", "设计缺陷", "需求冲突"]
+        },
+        "issue": {
+          "enum": ["无", "用例错误", "代码实现", "测试数据", "需求冲突", "前端不可验证", "环境依赖", "设计缺陷"]
+        },
+        "severity": {"enum": ["P0", "P1", "P2", "—"]},
+        "evidence": {"type": "string"},
+        "note": {"type": "string"},
+        "suggestion": {"type": "string"}
+      }
+    }
+  }
+}

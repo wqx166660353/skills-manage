@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "251b3c7b-27a1-43dd-bc5f-4f3d9351e7f3",
+  "path": "ccs-align",
+  "path_key": "ccs-align",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/thedotmack/claude-mem.git",
+    "subpath": "plugin/skills/ccs-align",
+    "branch": null
+  }
+}
