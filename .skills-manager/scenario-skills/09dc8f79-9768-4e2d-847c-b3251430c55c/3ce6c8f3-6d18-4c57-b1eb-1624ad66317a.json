@@ -7,7 +7,11 @@
     "claude_code": true,
     "codebuddy": true,
     "codex": true,
+    "command_code": true,
+    "cursor": true,
     "deepseek_harness": true,
+    "droid": true,
+    "gemini_cli": true,
     "opencode": true,
     "trae_cn": true,
     "workbuddy": true
