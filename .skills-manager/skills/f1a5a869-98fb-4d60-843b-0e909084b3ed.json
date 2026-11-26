@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1a5a869-98fb-4d60-843b-0e909084b3ed",
+  "path": "principle-type-system-discipline",
+  "path_key": "principle-type-system-discipline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\principle-type-system-discipline",
+    "branch": "main"
+  }
+}

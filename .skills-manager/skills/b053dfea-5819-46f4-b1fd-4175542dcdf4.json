@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b053dfea-5819-46f4-b1fd-4175542dcdf4",
+  "path": "no-comments",
+  "path_key": "no-comments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\no-comments",
+    "branch": "main"
+  }
+}

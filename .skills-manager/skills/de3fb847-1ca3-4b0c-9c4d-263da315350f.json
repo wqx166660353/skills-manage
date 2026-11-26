@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de3fb847-1ca3-4b0c-9c4d-263da315350f",
+  "path": "principle-boundary-discipline",
+  "path_key": "principle-boundary-discipline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\principle-boundary-discipline",
+    "branch": "main"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ffd61e3-49df-4ae9-812b-cc59df6aae56",
+  "path": "principle-model-the-domain",
+  "path_key": "principle-model-the-domain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\principle-model-the-domain",
+    "branch": "main"
+  }
+}

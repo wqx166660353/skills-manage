@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "75fa0e0c-88ed-41fe-a019-4da2a279a54a",
+  "path": "how",
+  "path_key": "how",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\how",
+    "branch": "main"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ceef733b-9abd-467d-878f-bb67fdfeb111",
+  "path": "recall",
+  "path_key": "recall",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\recall",
+    "branch": "main"
+  }
+}

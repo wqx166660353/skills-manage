@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db017559-15b1-458d-8fb6-40abc356266c",
+  "path": "triage-issue-reports",
+  "path_key": "triage-issue-reports",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\automations\\benny\\skills\\triage-issue-reports",
+    "branch": "main"
+  }
+}

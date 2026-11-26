@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b39ab1e9-4b4c-4512-8e55-fc771aee61a9",
+  "path": "principle-minimize-reader-load",
+  "path_key": "principle-minimize-reader-load",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\principle-minimize-reader-load",
+    "branch": "main"
+  }
+}

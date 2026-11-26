@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f7afefe-d39c-4fbd-a807-f31b9fc05e86",
+  "path": "ketchup-video",
+  "path_key": "ketchup-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\ketchup-video",
+    "branch": "main"
+  }
+}

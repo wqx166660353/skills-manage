@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e73c4162-c91a-4d3c-9dd0-d74c729774fd",
+  "path": "principle-foundational-thinking",
+  "path_key": "principle-foundational-thinking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\principle-foundational-thinking",
+    "branch": "main"
+  }
+}

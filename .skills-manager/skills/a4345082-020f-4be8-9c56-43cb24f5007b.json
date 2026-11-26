@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4345082-020f-4be8-9c56-43cb24f5007b",
+  "path": "correct",
+  "path_key": "correct",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\correct",
+    "branch": "main"
+  }
+}

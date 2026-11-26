@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "583d24ce-01e2-4bca-a02a-bb15f13b45b4",
+  "path": "ketchup",
+  "path_key": "ketchup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\ketchup",
+    "branch": "main"
+  }
+}

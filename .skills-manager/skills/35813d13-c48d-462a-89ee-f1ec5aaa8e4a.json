@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35813d13-c48d-462a-89ee-f1ec5aaa8e4a",
+  "path": "in-your-own-words",
+  "path_key": "in-your-own-words",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/cursor/plugins/tree/main/pstack",
+    "subpath": "pstack\\skills\\in-your-own-words",
+    "branch": "main"
+  }
+}
