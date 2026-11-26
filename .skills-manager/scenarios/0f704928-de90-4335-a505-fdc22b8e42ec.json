@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "0f704928-de90-4335-a505-fdc22b8e42ec",
+  "name": "pstack",
+  "description": "pstack skill bundle from cursor/plugins (architect, arena, swarm, interrogate, principles, prose)",
+  "icon": null,
+  "sort_order": 999
+}
