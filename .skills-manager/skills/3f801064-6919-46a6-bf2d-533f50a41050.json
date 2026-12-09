@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f801064-6919-46a6-bf2d-533f50a41050",
+  "path": "bro",
+  "path_key": "bro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\bro",
+    "branch": null
+  }
+}

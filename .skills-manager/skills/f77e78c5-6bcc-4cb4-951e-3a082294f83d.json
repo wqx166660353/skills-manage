@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f77e78c5-6bcc-4cb4-951e-3a082294f83d",
+  "path": "make-bot-ui",
+  "path_key": "make-bot-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\make-bot-ui",
+    "branch": null
+  }
+}

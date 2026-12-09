@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af422a74-d342-4c84-91dd-6bfeeea11184",
+  "path": "principle-guard-the-context-window",
+  "path_key": "principle-guard-the-context-window",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-guard-the-context-window",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "047d1d9c-b2c0-48ae-8754-c908fe469889",
+  "path": "principle-never-block-on-the-human",
+  "path_key": "principle-never-block-on-the-human",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-never-block-on-the-human",
+    "branch": null
+  }
+}

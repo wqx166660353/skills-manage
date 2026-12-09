@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e6a6d54-0d4f-4a2f-a271-d9bd60678483",
+  "path": "principle-test-behavior-not-implementation",
+  "path_key": "principle-test-behavior-not-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-test-behavior-not-implementation",
+    "branch": null
+  }
+}

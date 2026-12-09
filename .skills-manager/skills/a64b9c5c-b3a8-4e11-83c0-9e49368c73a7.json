@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a64b9c5c-b3a8-4e11-83c0-9e49368c73a7",
+  "path": "principle-build-the-lever",
+  "path_key": "principle-build-the-lever",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-build-the-lever",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bff8a8e-903e-4159-88eb-5c60fdd1df80",
+  "path": "interrogate",
+  "path_key": "interrogate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\interrogate",
+    "branch": null
+  }
+}

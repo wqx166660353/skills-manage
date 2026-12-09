@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21620d63-4f52-4fac-9c5b-9b26450f2ed3",
+  "path": "principle-model-the-domain",
+  "path_key": "principle-model-the-domain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-model-the-domain",
+    "branch": null
+  }
+}

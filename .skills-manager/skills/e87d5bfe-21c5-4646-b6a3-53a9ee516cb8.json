@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e87d5bfe-21c5-4646-b6a3-53a9ee516cb8",
+  "path": "principle-prove-it-works",
+  "path_key": "principle-prove-it-works",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-prove-it-works",
+    "branch": null
+  }
+}

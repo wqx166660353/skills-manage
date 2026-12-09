@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fbdef35-f55c-460d-8292-ea12b4eef09f",
+  "path": "principle-exhaust-the-design-space",
+  "path_key": "principle-exhaust-the-design-space",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-exhaust-the-design-space",
+    "branch": null
+  }
+}

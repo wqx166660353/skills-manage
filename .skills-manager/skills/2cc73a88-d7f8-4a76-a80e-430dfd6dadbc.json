@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cc73a88-d7f8-4a76-a80e-430dfd6dadbc",
+  "path": "principle-encode-lessons-in-structure",
+  "path_key": "principle-encode-lessons-in-structure",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-encode-lessons-in-structure",
+    "branch": null
+  }
+}

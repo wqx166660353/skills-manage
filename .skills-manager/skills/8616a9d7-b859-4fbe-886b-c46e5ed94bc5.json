@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8616a9d7-b859-4fbe-886b-c46e5ed94bc5",
+  "path": "principle-fix-root-causes",
+  "path_key": "principle-fix-root-causes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-fix-root-causes",
+    "branch": null
+  }
+}

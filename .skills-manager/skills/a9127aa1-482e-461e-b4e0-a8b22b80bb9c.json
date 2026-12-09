@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9127aa1-482e-461e-b4e0-a8b22b80bb9c",
+  "path": "poteto-mode",
+  "path_key": "poteto-mode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\poteto-mode",
+    "branch": null
+  }
+}

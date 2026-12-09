@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a165adbd-0dca-4560-81e1-24555187fb04",
+  "path": "reframe",
+  "path_key": "reframe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\reframe",
+    "branch": null
+  }
+}

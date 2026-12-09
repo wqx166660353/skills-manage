@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e73bdf8b-7349-4770-8d8c-15b7ac2b50d2",
+  "path": "unslop",
+  "path_key": "unslop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\unslop",
+    "branch": null
+  }
+}

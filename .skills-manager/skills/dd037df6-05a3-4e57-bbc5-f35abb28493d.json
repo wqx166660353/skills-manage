@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd037df6-05a3-4e57-bbc5-f35abb28493d",
+  "path": "no-prose",
+  "path_key": "no-prose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\no-prose",
+    "branch": null
+  }
+}

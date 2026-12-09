@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1022728e-3b02-4f6d-b5ab-870e206926ab",
+  "path": "principle-type-system-discipline",
+  "path_key": "principle-type-system-discipline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-type-system-discipline",
+    "branch": null
+  }
+}

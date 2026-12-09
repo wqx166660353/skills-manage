@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88a10526-147d-4d88-9599-f6da38bed16d",
+  "path": "technical-writing",
+  "path_key": "technical-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\technical-writing",
+    "branch": null
+  }
+}

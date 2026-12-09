@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbb1cab5-7b6f-44c1-a7b5-2dadc652f660",
+  "path": "in-your-own-words",
+  "path_key": "in-your-own-words",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\in-your-own-words",
+    "branch": null
+  }
+}

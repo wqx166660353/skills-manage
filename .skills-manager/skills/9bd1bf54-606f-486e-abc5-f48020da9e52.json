@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9bd1bf54-606f-486e-abc5-f48020da9e52",
+  "path": "ketchup-video",
+  "path_key": "ketchup-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\ketchup-video",
+    "branch": null
+  }
+}

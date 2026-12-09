@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8dfd6e7-57c4-4429-b77a-d88b8a5f822a",
+  "path": "benchmark-checklist",
+  "path_key": "benchmark-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\benchmark-checklist",
+    "branch": null
+  }
+}

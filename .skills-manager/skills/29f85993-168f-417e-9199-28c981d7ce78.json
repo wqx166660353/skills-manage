@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29f85993-168f-417e-9199-28c981d7ce78",
+  "path": "principle-experience-first",
+  "path_key": "principle-experience-first",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-experience-first",
+    "branch": null
+  }
+}
