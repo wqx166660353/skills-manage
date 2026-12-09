@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc146ee2-e42d-406d-ab3d-52f142446bd6",
+  "path": "Skill集合",
+  "path_key": "skill集合",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
